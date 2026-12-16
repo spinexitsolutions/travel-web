@@ -7,3 +7,5 @@ next-env.d.ts
 data/db.json
 .DS_Store
 *.zip
+.vercel
+.env*
